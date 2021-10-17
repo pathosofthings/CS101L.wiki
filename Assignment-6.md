@@ -1,0 +1,11 @@
+Assignment: Write a utility that Encodes and Decodes a Caesar Cipher. The Caesar Cipher is an encryption/decryption method that shifts the alphabet. The main loop of the program should ask the user if they want to encrypt, decrypt or quit. If they want to encrypt/decrypt, ask for the string and the # to shift by. Keep asking until the user quits.
+
+![Source_1](https://github.com/pathosofthings/CS101L/blob/main/Assignment_6/Screenshots/Code_1.png)
+![Source_2](https://github.com/pathosofthings/CS101L/blob/main/Assignment_6/Screenshots/Code_2.png)
+
+Main program prints a menu asking user if they want to encrypt, decrypt or quit. Program then gets the input for the user's choice. I added an additional else statement here so that an error is received if input is entered that isn't recognized. If the user chooses to encrypt/decrypt, they are asked first for the string input and then for the # to shift by. These arguments are passed to one of two functions, encrypt or decrypt, but I decided to combine the logic into one function, Caesar, since it was exactly the same for both with the # to shift by inverted. (I considered removing the encrypt/decrypt functions to make the program more concise, but didn't want to stray from the template.) The Caesar function creates a new empty string. (I also added while loops here that will allow for the user to enter a value > 25 or < -25 without leaving the alphabet. This wasn't mentioned in the assignment file, but it struck me as potential issue.) The function iterates through each character in the string, converting it to a Unicode value to shift it across the alphabet with some basic math. After it's been shifted, the value is converted back to a character and added to the empty string. If the for loop reaches a character that is not a letter (such as the spaces in the examples from the assignment) it will just add this character to the string without changing. The assignment didn't mention that numbers/symbols should be treated as errors, so I just ignored the possibility they would be included as input (but if they were, they would show up in the sequence as entered unaltered like spaces). The entire program will continue to loop until a user enters Q or q to quit.  
+
+![Output_1](https://github.com/pathosofthings/CS101L/blob/main/Assignment_6/Screenshots/Output.png)
+
+Example output
+
