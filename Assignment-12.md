@@ -1,0 +1,8 @@
+Assignment Description: Create classes derived from the Point class given in the prompt for drawing different shapes with the Python Turtle graphics module. (Box, filled box, circle, filled circle)
+
+![Source_1](https://github.com/pathosofthings/CS101L/blob/main/Assignment_12/Screenshots/Source_1.png)
+![Source_2](https://github.com/pathosofthings/CS101L/blob/main/Assignment_12/Screenshots/Source_2.png)
+
+Created a Box class that inherits from the Point class, with additional parameters for height and width. Box passes the other parameters (x1,y1,color) back to the constructor from the Point class and sets height and width in its own constructor. For the draw action I just followed the instructions from the example. Created the BoxFilled class dervied from Box, which has a new parameter for the fill color. This class passes all the arguments back to the Box class except for fill color which it sets with its own constructor. Draw action just calls the draw action from Box but uses the fill method from the Turtle module. Created Circle derived from point. Has an additional parameter for radius. The other arguments are passed back to the constructor from the Point class. The draw action draws a circle using the circle method and the radius. Created FilledCircle derived from Circle. Has an additional parameter for fill color (just like BoxFilled). The other arguments are passed back to Circle. The draw action just calls the draw action from Circle but using the Turtle fill method. Included some sample code at the bottom of different instances of these classes and called the draw method for them just to get some output. 
+
+![Output](https://github.com/pathosofthings/CS101L/blob/main/Assignment_12/Screenshots/Output_1.png)
